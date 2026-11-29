@@ -4,6 +4,16 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.33] — 2026-11-29
+
+### Added
+
+- Blog post on pricing and sending a freelance quote: an hourly rate from
+  billable hours with the Salary to Hourly Calculator, a project price for a set
+  margin with the Profit Margin Calculator, a dated plan from the Timeline Maker,
+  watermarked proofs with Watermark PDF and Watermark Image, and a signature
+  from the Email Signature Generator.
+
 ## [0.27.32] — 2026-11-28
 
 ### Added

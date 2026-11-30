@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.34] — 2026-11-30
+
+### Added
+
+- Blog post on decoding a Base64 webhook or queue payload: the Base64 Decoder
+  for the data field, String Escape / Unescape for JSON stored in a string, the
+  JSON Viewer for field paths, and a schema and types from the JSON Schema
+  Generator and JSON to TypeScript.
+
 ## [0.27.33] — 2026-11-29
 
 ### Added

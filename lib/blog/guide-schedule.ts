@@ -359,4 +359,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-visa-application-documents': '2026-11-26',
   'topic-online-shop-product-listing': '2026-11-28',
   'topic-small-office-it-setup': '2026-11-28',
+  'topic-freelance-project-quote': '2026-11-29',
 };

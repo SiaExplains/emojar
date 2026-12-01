@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.35] — 2026-12-01
+
+### Added
+
+- Blog post on measuring a room for floor tiles: the Fraction Calculator for
+  inch measurements, the Area Converter, the Percentage Calculator for waste,
+  the Exponent and Square Root Calculators to check the room is square, and the
+  Unit Price Calculator for adhesive bags.
+
 ## [0.27.34] — 2026-11-30
 
 ### Added

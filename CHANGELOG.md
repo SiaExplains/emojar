@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.37] — 2026-12-03
+
+### Added
+
+- Blog post on formatting an Instagram caption: the Fancy Text Generator for a
+  bold title and a struck-out price, Invisible Character for blank lines, Check
+  Mark and Arrow Symbols, the Upside Down Text Generator and the Character
+  Counter.
+
 ## [0.27.36] — 2026-12-02
 
 ### Added

@@ -363,4 +363,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-decode-a-webhook-payload': '2026-11-30',
   'topic-measure-a-room-for-tiles': '2026-12-01',
   'topic-event-poster-qr-code': '2026-12-02',
+  'topic-format-a-social-media-caption': '2026-12-03',
 };

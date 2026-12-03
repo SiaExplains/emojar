@@ -4,6 +4,14 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.36] — 2026-12-02
+
+### Added
+
+- Blog post on making a printed event poster with a trackable QR code: the UTM
+  Link Builder, the QR Code Generator and Scanner, Add Text to Image, the DPI &
+  Print Size Calculator and Grayscale PDF for a black-and-white copy check.
+
 ## [0.27.35] — 2026-12-01
 
 ### Added

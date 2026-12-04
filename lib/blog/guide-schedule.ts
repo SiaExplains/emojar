@@ -364,4 +364,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-measure-a-room-for-tiles': '2026-12-01',
   'topic-event-poster-qr-code': '2026-12-02',
   'topic-format-a-social-media-caption': '2026-12-03',
+  'topic-css-grid-photo-gallery': '2026-12-04',
 };

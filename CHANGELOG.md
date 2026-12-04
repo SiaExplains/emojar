@@ -4,6 +4,16 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.38] — 2026-12-04
+
+### Added
+
+- Blog post on building a responsive photo gallery with CSS Grid: the Image
+  Resizer for the photos, the CSS Grid Playground for an auto-fill layout with
+  one photo spanning two columns, the CSS Box Shadow Generator, the CSS
+  Transform Playground for a hover zoom and the Lorem Ipsum Generator for test
+  captions.
+
 ## [0.27.37] — 2026-12-03
 
 ### Added

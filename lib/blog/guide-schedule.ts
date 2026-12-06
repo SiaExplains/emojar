@@ -366,4 +366,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-format-a-social-media-caption': '2026-12-03',
   'topic-css-grid-photo-gallery': '2026-12-04',
   'topic-10k-training-schedule': '2026-12-06',
+  'topic-wordpress-to-hugo': '2026-12-06',
 };

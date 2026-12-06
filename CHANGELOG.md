@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.39] — 2026-12-06
+
+### Added
+
+- Blog post on planning a 10K training schedule backwards from race day: the
+  Day of the Week Calculator, the Date Calculator, the Week Number Calculator,
+  the Kilometers to Miles Converter, the Online Stopwatch for kilometre laps and
+  the Time Duration Calculator for long-run timing.
+
 ## [0.27.38] — 2026-12-04
 
 ### Added

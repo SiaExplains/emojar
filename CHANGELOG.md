@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.39] — 2026-12-06
+
+### Added
+
+- Blog post on moving a WordPress post to Hugo: the XML Formatter to read the
+  export file, HTML to Markdown for the post body, the JSON to TOML Converter
+  for hugo.toml, the Chmod Calculator for 403 errors after upload and the
+  Article Schema Generator for BlogPosting JSON-LD.
+
 ## [0.27.38] — 2026-12-04
 
 ### Added

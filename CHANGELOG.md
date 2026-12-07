@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.41] — 2026-12-07
+
+### Added
+
+- Blog post on saving for a house deposit: the Savings Goal Calculator for the
+  monthly target, the Ratio Calculator to split it between two incomes, the
+  Mortgage Calculator to compare 10% and 20% down with PMI, the EMI Calculator
+  for a 35-year offer and Number to Words for the deposit cheque.
+
 ## [0.27.40] — 2026-12-06
 
 ### Added

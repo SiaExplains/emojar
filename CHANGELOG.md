@@ -4,6 +4,14 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.42] — 2026-12-08
+
+### Added
+
+- Blog post on turning a scanned page into clean text: Image to Text (OCR) or
+  PDF to Text to read the page, Remove Line Breaks to rejoin paragraphs and
+  hyphenated words, the Duplicate Word Finder for "the the" and the Sentence
+  Length Checker for long sentences.
 ## [0.27.41] — 2026-12-07
 
 ### Added

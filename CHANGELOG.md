@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.43] — 2026-12-09
+
+### Added
+
+- Blog post on creating student accounts from a class list: Remove Empty Lines
+  to tidy the pasted names, Slug Generator for usernames, Add Prefix / Suffix
+  to Lines for school email addresses, Random String Generator for temporary
+  passwords and CSV Viewer to catch duplicate logins before import.
+
 ## [0.27.42] — 2026-12-08
 
 ### Added

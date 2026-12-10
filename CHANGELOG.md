@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.44] — 2026-12-10
+
+### Added
+
+- Blog post on making an animated GIF of a chess opening trap: Chess Board
+  Editor (FEN) to play the moves and set the puzzle FEN, Image Cropper to cut
+  each screenshot to the same square, GIF Maker to join the frames, and Special
+  Characters for chess symbols in the caption.
+
 ## [0.27.43] — 2026-12-09
 
 ### Added

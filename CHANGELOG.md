@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.45] — 2026-12-13
+
+### Added
+
+- Blog post on making a bookmarklet that strips tracking tags from links: URL
+  Parser & Query String Builder to preview the cleaned link, Regex Tester to
+  check the pattern for utm_, gclid and fbclid keys, JavaScript Minifier to put
+  the script on one line, and URL Encoder to make it safe for a bookmark.
+
 ## [0.27.44] — 2026-12-10
 
 ### Added

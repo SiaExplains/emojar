@@ -4,6 +4,14 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.45] — 2026-12-11
+
+### Added
+
+- Blog post on opening a JSON data export in a spreadsheet: JSON Viewer & Tree
+  Explorer to find the list of records, JSON to CSV to turn it into rows, JSON
+  Minifier to shrink the archived copy, and SHA-512 Generator to keep a checksum.
+
 ## [0.27.44] — 2026-12-10
 
 ### Added

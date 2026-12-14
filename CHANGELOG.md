@@ -4,7 +4,7 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
-## [0.27.45] — 2026-12-14
+## [0.27.48] — 2026-12-14
 
 ### Added
 
@@ -12,6 +12,32 @@ All notable changes to Emojar are documented here. The format follows
   Markdown to HTML for the draft, HTML to JSX Converter for the component, HTML
   Entity Encoder / Decoder to clean copied answers, FAQ Schema Generator for
   the JSON-LD and JSON-LD Validator & Viewer to check it.
+
+## [0.27.47] — 2026-12-13
+
+### Added
+
+- Blog post on making a bookmarklet that strips tracking tags from links: URL
+  Parser & Query String Builder to preview the cleaned link, Regex Tester to
+  check the pattern for utm_, gclid and fbclid keys, JavaScript Minifier to put
+  the script on one line, and URL Encoder to make it safe for a bookmark.
+
+## [0.27.46] — 2026-12-13
+
+### Added
+
+- Blog post on getting ready for a first ham radio Morse contact: Morse Code
+  Converter to practise a CQ call, Frequency Converter for band plans in kHz,
+  Length Converter to size a 40 m dipole, World Time Zone Map for UTC logging
+  and Country Explorer for station details.
+
+## [0.27.45] — 2026-12-11
+
+### Added
+
+- Blog post on opening a JSON data export in a spreadsheet: JSON Viewer & Tree
+  Explorer to find the list of records, JSON to CSV to turn it into rows, JSON
+  Minifier to shrink the archived copy, and SHA-512 Generator to keep a checksum.
 
 ## [0.27.44] — 2026-12-10
 

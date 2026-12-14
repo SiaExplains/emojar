@@ -4,7 +4,7 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
-## [0.27.45] — 2026-12-13
+## [0.27.46] — 2026-12-13
 
 ### Added
 
@@ -12,6 +12,14 @@ All notable changes to Emojar are documented here. The format follows
   Converter to practise a CQ call, Frequency Converter for band plans in kHz,
   Length Converter to size a 40 m dipole, World Time Zone Map for UTC logging
   and Country Explorer for station details.
+
+## [0.27.45] — 2026-12-11
+
+### Added
+
+- Blog post on opening a JSON data export in a spreadsheet: JSON Viewer & Tree
+  Explorer to find the list of records, JSON to CSV to turn it into rows, JSON
+  Minifier to shrink the archived copy, and SHA-512 Generator to keep a checksum.
 
 ## [0.27.44] — 2026-12-10
 

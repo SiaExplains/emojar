@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.46] — 2026-12-13
+
+### Added
+
+- Blog post on getting ready for a first ham radio Morse contact: Morse Code
+  Converter to practise a CQ call, Frequency Converter for band plans in kHz,
+  Length Converter to size a 40 m dipole, World Time Zone Map for UTC logging
+  and Country Explorer for station details.
+
 ## [0.27.45] — 2026-12-11
 
 ### Added

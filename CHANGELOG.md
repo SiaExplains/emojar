@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.45] — 2026-12-14
+
+### Added
+
+- Blog post on adding an FAQ section and FAQPage schema to a React page:
+  Markdown to HTML for the draft, HTML to JSX Converter for the component, HTML
+  Entity Encoder / Decoder to clean copied answers, FAQ Schema Generator for
+  the JSON-LD and JSON-LD Validator & Viewer to check it.
+
 ## [0.27.44] — 2026-12-10
 
 ### Added

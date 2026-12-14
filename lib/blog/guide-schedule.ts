@@ -373,4 +373,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-chess-opening-gif': '2026-12-10',
   'topic-json-data-export-to-spreadsheet': '2026-12-11',
   'topic-ham-radio-first-contact': '2026-12-13',
+  'topic-tracking-link-bookmarklet': '2026-12-13',
 };

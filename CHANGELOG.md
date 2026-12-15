@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.49] — 2026-12-15
+
+### Added
+
+- Blog post on making a favicon, logo PNG and link preview image for a new
+  website: SVG to PNG for the logo, Color Picker for the brand colour, Favicon
+  Generator for the icon package, Social Media Image Resizer for the 1200 × 630
+  share image and Meta Tag & Open Graph Generator for the tags.
+
 ## [0.27.48] — 2026-12-14
 
 ### Added

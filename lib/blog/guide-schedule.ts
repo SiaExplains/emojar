@@ -375,4 +375,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-ham-radio-first-contact': '2026-12-13',
   'topic-tracking-link-bookmarklet': '2026-12-13',
   'topic-react-faq-section': '2026-12-14',
+  'topic-favicon-and-share-image': '2026-12-15',
 };

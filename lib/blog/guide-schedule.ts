@@ -376,4 +376,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-tracking-link-bookmarklet': '2026-12-13',
   'topic-react-faq-section': '2026-12-14',
   'topic-favicon-and-share-image': '2026-12-15',
+  'topic-single-file-html-images': '2026-12-16',
 };

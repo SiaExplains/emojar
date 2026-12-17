@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.50] — 2026-12-16
+
+### Added
+
+- Blog post on embedding images in a single HTML file with Base64 data URIs:
+  Image Converter to shrink the photo to WebP, Image to Base64 for the data
+  URIs and snippets, Base64 Encoder for an inline SVG icon, HTML Formatter to
+  tidy the markup and Base64 to Image to check each embedded image.
+
 ## [0.27.49] — 2026-12-15
 
 ### Added

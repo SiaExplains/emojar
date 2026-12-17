@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.51] — 2026-12-17
+
+### Added
+
+- Blog post on sending a rental application as one password-protected PDF:
+  Fill PDF Form for the agent's form, Edit PDF to fix a typo and fill a scanned
+  page, HEIC to JPG and Image Converter to turn payslip photos into PDF pages,
+  Merge PDF to combine everything and Protect PDF to add the password.
+
 ## [0.27.50] — 2026-12-16
 
 ### Added

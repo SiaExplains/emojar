@@ -378,4 +378,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-favicon-and-share-image': '2026-12-15',
   'topic-single-file-html-images': '2026-12-16',
   'topic-rental-application-pdf': '2026-12-17',
+  'topic-tabletop-rpg-one-shot': '2026-12-18',
 };

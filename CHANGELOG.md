@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.52] — 2026-12-18
+
+### Added
+
+- Blog post on running a tabletop RPG one-shot: Dice Roller for ability scores
+  and advantage rolls, Sort Lines for initiative order, Coin Flip for ties,
+  Wheel Spinner for a random encounter table and Markdown Previewer for the
+  session notes.
+
 ## [0.27.51] — 2026-12-17
 
 ### Added

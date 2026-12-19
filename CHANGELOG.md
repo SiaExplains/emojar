@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.53] — 2026-12-19
+
+### Added
+
+- Blog post on making iron-on T-shirt transfers: Clothing Size Converter for
+  the shirt order, Measurement Reference and Aspect Ratio Calculator for the
+  print size, Background Remover and Image Flipper for the design and Image
+  Converter for an A4 or Letter PDF.
+
 ## [0.27.52] — 2026-12-18
 
 ### Added

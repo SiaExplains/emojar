@@ -379,4 +379,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-single-file-html-images': '2026-12-16',
   'topic-rental-application-pdf': '2026-12-17',
   'topic-tabletop-rpg-one-shot': '2026-12-18',
+  'topic-iron-on-t-shirt-transfers': '2026-12-19',
 };

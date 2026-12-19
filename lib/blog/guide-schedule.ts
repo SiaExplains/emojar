@@ -377,4 +377,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-react-faq-section': '2026-12-14',
   'topic-favicon-and-share-image': '2026-12-15',
   'topic-single-file-html-images': '2026-12-16',
+  'topic-iron-on-t-shirt-transfers': '2026-12-19',
 };

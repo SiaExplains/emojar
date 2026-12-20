@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.54] — 2026-12-20
+
+### Added
+
+- Blog post on splitting a scanned sheet music PDF into parts: Rotate PDF for
+  sideways pages, Reorder PDF Pages for swapped and blank ones, Split PDF for
+  one file per player, Extract PDF Pages for repeats, and PDF to PNG with Image
+  Rotator for a single straightened page.
+
 ## [0.27.53] — 2026-12-19
 
 ### Added

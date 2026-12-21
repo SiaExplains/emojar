@@ -4,6 +4,16 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.55] — 2026-12-21
+
+### Added
+
+- Blog post on planning a shop sale: VAT Calculator and Profit Margin
+  Calculator for the margin at full and sale price, Discount Calculator for
+  stacked discounts, Percentage Increase Calculator for the deepest discount a
+  margin floor allows, Countdown Timer Generator for the closing date and
+  Uppercase Converter for shelf signs.
+
 ## [0.27.54] — 2026-12-20
 
 ### Added

@@ -382,4 +382,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-iron-on-t-shirt-transfers': '2026-12-19',
   'topic-split-sheet-music-into-parts': '2026-12-20',
   'topic-plan-a-shop-sale': '2026-12-21',
+  'topic-yaml-config-mistakes': '2026-12-22',
 };

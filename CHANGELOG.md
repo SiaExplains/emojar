@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.56] — 2026-12-22
+
+### Added
+
+- Blog post on finding the mistake in a YAML config file: YAML to JSON for the
+  syntax error and the parsed values, Find and Replace for tabs, JSON Diff and
+  Text Diff to check the fixes, JSON Formatter for sorted keys and JSON to YAML
+  for the trip back.
+
 ## [0.27.55] — 2026-12-21
 
 ### Added

@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.57] — 2026-12-23
+
+### Added
+
+- Blog post on rewriting an all-caps notice in plain English: Text Case
+  Converter and Lowercase Converter for the capitals, Readability Score Checker
+  and Sentence Length Checker to find the long sentences, Sentence Counter and
+  Text to Speech to check the rewrite.
+
 ## [0.27.56] — 2026-12-22
 
 ### Added

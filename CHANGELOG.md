@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.57] — 2026-12-24
+
+### Added
+
+- Blog post on sending JSON to an XML-only system: XML Formatter to read the
+  partner's sample, JSON Validator for the syntax check, JSON to XML with
+  attributes and repeated elements, then XML to JSON and JSON Diff to see which
+  values changed on the round trip.
+
 ## [0.27.56] — 2026-12-22
 
 ### Added

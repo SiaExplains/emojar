@@ -4,6 +4,14 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.57] — 2026-12-25
+
+### Added
+
+- Blog post on blocking filter and sort URLs in robots.txt: CSV Viewer for the
+  crawler log, URL Decoder and URL Parser to read the parameters, Robots.txt
+  Generator to write and test the rules and CSV to Markdown for the ticket.
+
 ## [0.27.56] — 2026-12-22
 
 ### Added

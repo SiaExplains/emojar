@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.57] — 2026-12-26
+
+### Added
+
+- Blog post on relearning keyboard shortcuts after switching from Windows to a
+  Mac: Keyboard Shortcut Reference to look up the Mac keys, Flashcard Maker to
+  drill ten of them, Keyboard Tester for the modifier keys and Typing Speed
+  Test to track the recovery.
+
 ## [0.27.56] — 2026-12-22
 
 ### Added

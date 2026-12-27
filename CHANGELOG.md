@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.57] — 2026-12-27
+
+### Added
+
+- Blog post on planning a house move: Add or Subtract Days for the dates before
+  moving day, Eisenhower Matrix for sorting the jobs, Decision Matrix for
+  movers or a hired van, Kanban Board for due dates and a searchable box list,
+  and QR Code Generator for box labels.
+
 ## [0.27.56] — 2026-12-22
 
 ### Added

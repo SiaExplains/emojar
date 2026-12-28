@@ -4,6 +4,16 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.62] — 2026-12-28
+
+### Added
+
+- Blog post on building a CSS hero section with a slanted edge: Contrast
+  Checker for white text on each gradient stop, CSS Gradient Generator, CSS
+  Flexbox Playground and CSS Unit Visualizer for the background, layout and
+  sizes, CSS Clip-Path Generator for the slant and CSS Formatter for the final
+  stylesheet.
+
 ## [0.27.61] — 2026-12-27
 
 ### Added

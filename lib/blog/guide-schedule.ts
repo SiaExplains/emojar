@@ -387,4 +387,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-json-to-xml-round-trip': '2026-12-24',
   'topic-filter-urls-robots-txt': '2026-12-25',
   'topic-switch-windows-to-mac-keyboard': '2026-12-26',
+  'topic-plan-a-house-move': '2026-12-27',
 };

@@ -383,4 +383,10 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-split-sheet-music-into-parts': '2026-12-20',
   'topic-plan-a-shop-sale': '2026-12-21',
   'topic-yaml-config-mistakes': '2026-12-22',
+  'topic-plain-english-notice': '2026-12-23',
+  'topic-json-to-xml-round-trip': '2026-12-24',
+  'topic-filter-urls-robots-txt': '2026-12-25',
+  'topic-switch-windows-to-mac-keyboard': '2026-12-26',
+  'topic-plan-a-house-move': '2026-12-27',
+  'topic-slanted-hero-section': '2026-12-28',
 };

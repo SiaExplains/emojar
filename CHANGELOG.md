@@ -4,6 +4,60 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.62] — 2026-12-28
+
+### Added
+
+- Blog post on building a CSS hero section with a slanted edge: Contrast
+  Checker for white text on each gradient stop, CSS Gradient Generator, CSS
+  Flexbox Playground and CSS Unit Visualizer for the background, layout and
+  sizes, CSS Clip-Path Generator for the slant and CSS Formatter for the final
+  stylesheet.
+
+## [0.27.61] — 2026-12-27
+
+### Added
+
+- Blog post on planning a house move: Add or Subtract Days for the dates before
+  moving day, Eisenhower Matrix for sorting the jobs, Decision Matrix for
+  movers or a hired van, Kanban Board for due dates and a searchable box list,
+  and QR Code Generator for box labels.
+
+## [0.27.60] — 2026-12-26
+
+### Added
+
+- Blog post on relearning keyboard shortcuts after switching from Windows to a
+  Mac: Keyboard Shortcut Reference to look up the Mac keys, Flashcard Maker to
+  drill ten of them, Keyboard Tester for the modifier keys and Typing Speed
+  Test to track the recovery.
+
+## [0.27.59] — 2026-12-25
+
+### Added
+
+- Blog post on blocking filter and sort URLs in robots.txt: CSV Viewer for the
+  crawler log, URL Decoder and URL Parser to read the parameters, Robots.txt
+  Generator to write and test the rules and CSV to Markdown for the ticket.
+
+## [0.27.58] — 2026-12-24
+
+### Added
+
+- Blog post on sending JSON to an XML-only system: XML Formatter to read the
+  partner's sample, JSON Validator for the syntax check, JSON to XML with
+  attributes and repeated elements, then XML to JSON and JSON Diff to see which
+  values changed on the round trip.
+
+## [0.27.57] — 2026-12-23
+
+### Added
+
+- Blog post on rewriting an all-caps notice in plain English: Text Case
+  Converter and Lowercase Converter for the capitals, Readability Score Checker
+  and Sentence Length Checker to find the long sentences, Sentence Counter and
+  Text to Speech to check the rewrite.
+
 ## [0.27.56] — 2026-12-22
 
 ### Added

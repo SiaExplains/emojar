@@ -385,4 +385,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-yaml-config-mistakes': '2026-12-22',
   'topic-plain-english-notice': '2026-12-23',
   'topic-json-to-xml-round-trip': '2026-12-24',
+  'topic-filter-urls-robots-txt': '2026-12-25',
 };

@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.63] — 2026-12-29
+
+### Added
+
+- Blog post on writing a pendulum lab report: Online Stopwatch laps for the
+  timing, Average Calculator for the mean and spread, Scientific Calculator for
+  g and the uncertainty, Percentage Difference Calculator for the percent
+  error, and Math Symbols and Special Characters for the write-up.
+
 ## [0.27.62] — 2026-12-28
 
 ### Added

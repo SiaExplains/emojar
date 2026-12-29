@@ -389,4 +389,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-switch-windows-to-mac-keyboard': '2026-12-26',
   'topic-plan-a-house-move': '2026-12-27',
   'topic-slanted-hero-section': '2026-12-28',
+  'topic-pendulum-lab-report': '2026-12-29',
 };

@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.64] — 2026-12-30
+
+### Added
+
+- Blog post on turning a CSV into a CSS bar chart: CSV to JSON for the data,
+  Color Converter and Color Palette Generator for three bar colours from one
+  brand colour, Contrast Checker and Color Blindness Simulator to test them,
+  and CSS Border Radius Generator for the rounded bar ends.
+
 ## [0.27.63] — 2026-12-29
 
 ### Added

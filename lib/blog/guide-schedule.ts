@@ -390,4 +390,5 @@ export const GUIDE_SCHEDULE: Record<string, string> = {
   'topic-plan-a-house-move': '2026-12-27',
   'topic-slanted-hero-section': '2026-12-28',
   'topic-pendulum-lab-report': '2026-12-29',
+  'topic-csv-bar-chart': '2026-12-30',
 };

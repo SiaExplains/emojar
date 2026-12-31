@@ -5,6 +5,12 @@ import { ToolInputError } from '../engines/data';
 
 export type VideoQuality = 'high' | 'balanced' | 'small';
 
+/**
+ * mediabunny copies the input's tags to the output unless told otherwise.
+ * For phone videos that includes the GPS location, so video output gets none.
+ */
+const NO_TAGS = {};
+
 export async function compressVideo(
   file: File,
   opts: {
@@ -70,6 +76,7 @@ export async function compressVideo(
     audio: opts.removeAudio
       ? { discard: true }
       : { codec: audioCodec, bitrate: mb.QUALITY_MEDIUM },
+    tags: NO_TAGS,
   });
   if (!conversion.isValid)
     throw new ToolInputError(
@@ -111,6 +118,8 @@ export async function convertAudioWebCodecs(
     output,
     video: { discard: true },
     audio: { codec, bitrate: kbps * 1000, forceTranscode: true },
+    // Keep title, artist and cover art; `raw` can hold a GPS location.
+    tags: ({ raw: _raw, ...tags }) => tags,
   });
   if (!conversion.isValid)
     throw new ToolInputError(
@@ -167,6 +176,7 @@ export async function trimVideo(
     copy: opts.precise
       ? false
       : { boundaryPolicy: 'expand', shiftTolerance: Infinity },
+    tags: NO_TAGS,
   });
   if (!conversion.isValid)
     throw new ToolInputError(

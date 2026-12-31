@@ -55,7 +55,7 @@ If your marketplace asks for a certain size, follow its rules instead of the 160
 
 Mara's clip shows the motor starting and the display lighting up. The [Video Compressor](/online-tool/audio-video-tools/video-compressor) starts with **Quality** on Balanced, **Max resolution** on 720p and **Format** on MP4, and those settings suit an ad. The limit counts the shorter side, so a 4K clip filmed upright, 2160 × 3840, becomes 720 × 1280. Tick **Remove audio** if people are talking in the background, unless the buyer needs to hear the motor.
 
-Videos can carry a location too, and it is harder to get rid of. The EXIF Viewer is made for photos, and the compressor doesn't promise to remove metadata. An MP4 that is saved as MP4 can keep its location tag. The safest way is to turn off location for the camera app and then film the clip. If you can't film it again, set **Format** to WebM (VP9 + Opus), which leaves the location tag out. Check that your marketplace accepts WebM files first.
+Videos can carry a location too. The compressor leaves the original's metadata tags, including the location, out of the new file, so post the compressed copy and not the clip from your phone. The EXIF Viewer is made for photos and won't show you what a video contains.
 
 The compressor can't blur anything either, so film against a wall or a hedge, away from doors and parked cars.
 

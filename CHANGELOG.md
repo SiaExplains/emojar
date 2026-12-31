@@ -4,6 +4,16 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.66] — 2026-12-31
+
+### Fixed
+
+- Video Compressor and Video Trimmer no longer copy metadata tags from the
+  original, so the GPS location in a phone video is gone from the saved file.
+  Before, it could survive when an MP4 was saved as MP4. Audio Converter still
+  keeps the title, artist and cover art but drops location tags in M4A and OGG
+  files.
+
 ## [0.27.65] — 2026-12-31
 
 ### Added

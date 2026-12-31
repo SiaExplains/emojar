@@ -146,6 +146,10 @@ export const AUDIO_VIDEO_TOOLS: ToolDefinition[] = [
         a: 'There is no upload, so no server limit — the browser keeps the video in memory. Files of a few hundred MB work on most computers; phones may struggle with very large videos.',
       },
       {
+        q: 'Does the clip keep the video’s location data?',
+        a: 'No. Metadata tags such as the GPS location and the title are left out of the clip in both modes.',
+      },
+      {
         q: 'Does it work on iPhone?',
         a: 'Yes in Safari 17 or later, which supports WebCodecs. Older iOS versions show a message instead.',
       },
@@ -198,6 +202,10 @@ export const AUDIO_VIDEO_TOOLS: ToolDefinition[] = [
       {
         q: 'Is there a file size limit?',
         a: 'No fixed limit, but the whole result is kept in memory — a few gigabytes may be too much for phones and older laptops.',
+      },
+      {
+        q: 'Does it remove the location from a video?',
+        a: 'Yes. Metadata tags such as the GPS location and the title are left out of the compressed file. Anything visible or audible in the video is still there.',
       },
     ],
   },

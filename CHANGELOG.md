@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.65] — 2026-12-31
+
+### Added
+
+- Blog post on removing private details from photos before selling online: EXIF
+  Viewer for the GPS location, Blur & Pixelate Image for house and serial
+  numbers, PDF to JPG for a redacted receipt, and Image Compressor and Video
+  Compressor for the upload.
+
 ## [0.27.64] — 2026-12-30
 
 ### Added

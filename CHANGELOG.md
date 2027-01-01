@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.66] — 2027-01-01
+
+### Added
+
+- Blog post on recording a voice-over that fits a video: Reading Time
+  Calculator for the script length at your own pace, Text to Speech for a first
+  listen, Microphone Test for the level, Voice Recorder for one take per scene,
+  Audio Trimmer for the ends and Audio Converter for a smaller copy.
+
 ## [0.27.65] — 2026-12-31
 
 ### Added

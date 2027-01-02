@@ -4,6 +4,15 @@ All notable changes to Emojar are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.27.67] — 2027-01-02
+
+### Added
+
+- Blog post on working out the calories in a homemade recipe: Cooking
+  Measurement Converter for cups to grams, Energy Converter for labels in
+  kilojoules, Ratio Calculator for the total and the portion, Calorie Calculator
+  and BMR Calculator for the daily figure, and Add Text to Image for the label.
+
 ## [0.27.66] — 2027-01-01
 
 ### Added
